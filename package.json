@@ -1,0 +1,20 @@
+{
+  "name": "app-store-assets",
+  "version": "1.0.0",
+  "description": "Generate all App Store submission assets for Picflip AI",
+  "main": "generate.js",
+  "bin": {
+    "app-store-assets": "./generate.js"
+  },
+  "scripts": {
+    "generate": "node generate.js",
+    "test": "node generate.js --app picflip --lang en --dry-run"
+  },
+  "dependencies": {
+    "sharp": "^0.33.2",
+    "commander": "^12.0.0",
+    "mustache": "^4.2.0"
+  },
+  "author": "Jan Redmann <janredmann1@gmail.com>",
+  "license": "MIT"
+}
